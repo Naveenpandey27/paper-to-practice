@@ -18,11 +18,6 @@
 | 8 | **Limitations.** What worked, what didn't, what we'd change. | [results/observations.md](results/observations.md) |
 | 9 | **GitHub.** This folder. | — |
 
-## Write-up
-
-A plain-English, Medium-style article covering the whole project: [article/medium-article.md](article/medium-article.md)
-(images in `article/images/`, regenerate with `python article/make_images.py`).
-
 ## Quick start
 
 ```bash

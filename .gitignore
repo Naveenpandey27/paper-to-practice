@@ -245,5 +245,5 @@ papers/*/results/visualizations/*-smoke-*
 .DS_Store
 Thumbs.db
 
-# generated article preview (rebuild with article/build_preview.py)
-papers/*/article/preview/
+# private drafts (kept local only)
+papers/*/article/
