@@ -1,5 +1,7 @@
 # paper-to-practice
 
+Implementing AI and Machine Learning research papers from theory to practice. Exploring architectures, reproducing experiments, building working implementations, and documenting practical insights.
+
 Reading a paper tells you what the authors found. Implementing it tells you what they left out.
 
 This repo turns AI research papers into working code, runs controlled experiments on them, and writes down what
