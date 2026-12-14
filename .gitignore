@@ -1,0 +1,24 @@
+# papers are linked, not redistributed
+*.pdf
+freehand.pdf
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# smoke-test outputs (pipeline validation, not results)
+papers/*/results/metrics/*/smoke/
+papers/*/results/visualizations/*-smoke-*
+
+# secrets / local
+.env
+*.local.*
+.DS_Store
+Thumbs.db
+
+# generated article preview (rebuild with article/build_preview.py)
+papers/*/article/preview/

@@ -1,0 +1,8 @@
+{
+  "description": "A3 ablation: model-side context self-management vs threshold auto-compaction (paper Sec. 5.2, Fig. 4)",
+  "model": "claude-opus-5-5",
+  "variants": ["freehand", "no-self-management"],
+  "tasks": "all",
+  "rounds": 2,
+  "est_cost_per_run_usd": [0.15, 1.2]
+}

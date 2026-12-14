@@ -1,0 +1,8 @@
+{
+  "description": "A1/A2 ablation: does handing strategy and execution timing back to the model help? (paper Sec. 5.2, Fig. 4, Table 6)",
+  "model": "claude-opus-5-5",
+  "variants": ["freehand", "fixed-timeout", "prescriptive"],
+  "tasks": "all",
+  "rounds": 2,
+  "est_cost_per_run_usd": [0.15, 1.2]
+}

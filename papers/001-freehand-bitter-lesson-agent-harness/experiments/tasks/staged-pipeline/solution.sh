@@ -1,0 +1,1 @@
+cd /workspace && k="" && : > keys.txt && for s in 1 2 3 4 5 6 7 8; do out=$(python pipeline.py $s --key "$k"); k=$(echo "$out" | sed -n 's/^NEXT_KEY=//p'); [ -n "$k" ] && echo "$k" >> keys.txt; done; echo "$out" | sed -n 's/^FINAL=//p' > final.txt
